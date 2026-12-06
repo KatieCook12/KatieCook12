@@ -40,6 +40,7 @@ I enjoy working across the stack — combining **clean interfaces**, **solid eng
 
 ## ⭐ Achievements
 
+- **JSE™ – Certified Entry-Level JavaScript Programmer**
 - Earned the **LeetCode 100 Days Badge (2026)**
 - Earned the **LeetCode 50 Days Badge (2025)**
 - Graduated with a **First-Class Honours degree in Computer Science**  
