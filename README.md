@@ -40,13 +40,13 @@ I enjoy working across the stack — combining **clean interfaces**, **solid eng
 
 ## ⭐ Achievements
 
-- **JSE™ – Certified Entry-Level JavaScript Programmer**
+- **JSE™ – Certified Entry-Level JavaScript Programmer** — [Verify Credential](https://www.credly.com/badges/bfb09889-16e9-4416-95a2-895084371377/public_url)
 - Earned the **LeetCode 100 Days Badge (2026)**
 - Earned the **LeetCode 50 Days Badge (2025)**
-- Graduated with a **First-Class Honours degree in Computer Science**  
-- Achieved a **90% university accredited grade** in the **Professional Diploma in UX Design** from the **UX Design Institute**  
-- Certified in **AWS Cloud Practitioner Essentials** by **Amazon Web Services**  
-- Completed **WAI0.1x: Introduction to Web Accessibility** 
+- Graduated with a **First-Class Honours degree in Computer Science**
+- Achieved a **90% university-accredited grade** in the **Professional Diploma in UX Design** from the **UX Design Institute**
+- Completed **AWS Cloud Practitioner Essentials** by **Amazon Web Services**
+- Completed **WAI0.1x: Introduction to Web Accessibility**
 - Completed **Learn TypeScript**, **Learn React**, **Advanced React**, **Learn Accessible Web Design**, and **Learn Vue** courses by **Scrimba**
 
 ---
